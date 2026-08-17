@@ -81,7 +81,7 @@ IDENTITIES = [
         "variants": [
             ("Priya Chandran", "priya.chandran@example.com", 15),
             ("Priya Chandran", "priya.chandran@example.net", 10),
-            ("priya", "priya@192.168.1.162", 2),            # unconfigured git, LAN IP fallback
+            ("priya", "priya+192.168.1.162@example.com", 2),  # unconfigured git, LAN IP fallback
         ],
     },
     {
@@ -96,7 +96,7 @@ IDENTITIES = [
         "variants": [
             ("Sam Whitfield", "sam.whitfield@example.com", 7),
             ("Sam Whitfield", "swhitfield@example.org", 3),
-            ("swhitfield", "swhitfield@Sams-MacBook-Pro.local", 2),  # macOS mDNS hostname
+            ("swhitfield", "swhitfield+Sams-MacBook-Pro.local@example.com", 2),  # macOS mDNS hostname
         ],
     },
     {"variants": [("Erin Novak", "erin.novak@example.com", 15)]},
@@ -129,7 +129,7 @@ LONG_TAIL = [
     ("root", "root@ip-10-0-1-23"),                # CI runner on a cloud VM
     ("jenkins", "jenkins@build-server-03"),        # CI bot
     ("vagrant", "vagrant@vagrant-ubuntu-trusty-64"),  # local Vagrant VM
-    ("dev", "dev@localhost.localdomain"),          # classic Linux default FQDN
+    ("dev", "dev+localhost.localdomain@example.com"),  # classic Linux default FQDN fallback
 ]
 
 # Flat pool of every (name, email) variant used above, for scenario commits
